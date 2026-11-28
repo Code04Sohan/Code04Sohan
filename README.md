@@ -24,7 +24,6 @@ Here are some ideas to get you started:
 ---
 
 **Developer** at [Titan Logic Systems](https://tlsystems.in)  
-<br/>
 **Founder** at [BAHA Interactive](https://bahainteractive.itch.io)
 <br/>
 **Freelance** at [Sohan Web Systems](https://sohan-web-systems.pages.dev)
