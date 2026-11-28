@@ -1,4 +1,4 @@
-## Hi there 👋
+<!-- ## Hi there 👋
 
 <!--
 **Code04Sohan/Code04Sohan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,21 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<div align="center">
+
+### Sohan Adhikari
+
+`Web & Portal Developer` • `Custom ERP` • `Game Dev`
+
+---
+
+**Developer** at [Titan Logic Systems](https://tlsystems.in)  
+**Founder** at [BAHA Interactive](https://itch.io)  
+**Freelance** at [Sohan Web Systems](https://pages.dev)
+
+<br/>
+
+[Portfolio](https://pages.dev) • [Itch.io](https://itch.io) • [GitHub](https://github.com)
+
+</div>
