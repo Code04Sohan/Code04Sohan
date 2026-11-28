@@ -19,12 +19,14 @@ Here are some ideas to get you started:
 
 ### Sohan Adhikari
 
-`Web & Portal Developer` • `Custom ERP` • `Game Dev`
+`Web & ERP Systems Developer` • `Agentic AI & AI-ML` • `Game Dev`
 
 ---
 
 **Developer** at [Titan Logic Systems](https://tlsystems.in)  
+<br/>
 **Founder** at [BAHA Interactive](https://bahainteractive.itch.io)
+<br/>
 **Freelance** at [Sohan Web Systems](https://sohan-web-systems.pages.dev)
 
 <br/>
